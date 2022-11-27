@@ -1,6 +1,6 @@
 # Öku Kohvik
 ## Projekti idee
-Mõtte teha sellist projekti tuli suht järsku, ning oli valitud autorite ühishuvide järgi. Idee on teha Eestis populaarse kohviku "Nurri kassikohvik" sarnast projekti, aga asendates kasse, öökullide vastu.
+Mõte teha sellist projekti tuli üsna järsku, ning oli valitud autorite ühishuvide järgi. Idee on teha Eestis populaarse kohviku "Nurri kassikohvik" sarnast projekti, aga asendates kassid öökullidega ehk teha hoopis öökullikohvik.
 ## lalal
 asdasd
 ## lalal
