@@ -12,8 +12,7 @@ Nikita Buksbaum
 
 ***
 
-Pärl lihtsalt Pärl
-
+Pärl Pind
 ## Tiimisisene tööjaotus
 
 ### OSAD
