@@ -17,23 +17,23 @@ Pärl lihtsalt Pärl
 ## Tiimisisene tööjaotus
 
 ### OSAD
-Logo - Pärl
-Header - Ivika
-Footer - Nikita
+> Logo - Pärl
+> Header - Ivika
+> Footer - Nikita
 
 ### LEHED
-Avaleht - Ivika
-Meist - Pärl
-Menüü - Pärl
-Meie linnud - Ivika kujundus
-Hinnakiri - Nikita
-Kontakt - Nikita
+> Avaleht - Ivika
+> Meist - Pärl
+> Menüü - Pärl
+> Meie linnud - Ivika kujundus
+> Hinnakiri - Nikita
+> Kontakt - Nikita
 
 ### LISA
-Wiki - Nikita
-Ivika - JavaScript
-Pärl, Nikita - Error free 
-Ühine kujundus - Pärl
+> Wiki - Nikita
+> Ivika - JavaScript
+> Pärl, Nikita - Error free 
+> Ühine kujundus - Pärl
 ***
 
 
