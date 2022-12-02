@@ -1,7 +1,7 @@
 # Öku Kohvik
 ## Projekti idee
 Mõte teha sellist projekti tuli üsna järsku, ning oli valitud autorite ühishuvide järgi. Idee on teha Eestis populaarse kohviku "Nurri kassikohvik" sarnast projekti, aga asendates kassid öökullidega ehk teha hoopis öökullikohvik.
-## Tiimliikmed
+## Tiimiliikmed
 asdasd
 ## Tiimisisene tööjaotus
 asdasd
